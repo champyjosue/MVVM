@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\champ\\source\\repos\\MVVM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\views\\recordsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:views\\recordsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\resources\\styles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:resources\\styles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\views\\recordsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:views\\recordsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|c:\\users\\champ\\source\\repos\\mvvm\\mvvm.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{04F544DB-4CB2-4A8B-8518-74A4F8DFADBC}|MVVM.csproj|solutionrelative:mvvm.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-19T22:47:51.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "styles.xaml",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\Resources\\styles.xaml",
+              "RelativeDocumentMoniker": "Resources\\styles.xaml",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\Resources\\styles.xaml",
+              "RelativeToolTip": "Resources\\styles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-19T22:33:53.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecordsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\Views\\RecordsView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\RecordsView.xaml.cs",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\Views\\RecordsView.xaml.cs",
+              "RelativeToolTip": "Views\\RecordsView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T22:16:38.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecordsView.xaml",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\Views\\RecordsView.xaml",
+              "RelativeDocumentMoniker": "Views\\RecordsView.xaml",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\Views\\RecordsView.xaml",
+              "RelativeToolTip": "Views\\RecordsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-19T22:14:38.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T22:07:47.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-19T22:07:52.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MVVM.csproj",
+              "DocumentMoniker": "C:\\Users\\champ\\source\\repos\\MVVM\\MVVM.csproj",
+              "RelativeDocumentMoniker": "MVVM.csproj",
+              "ToolTip": "C:\\Users\\champ\\source\\repos\\MVVM\\MVVM.csproj",
+              "RelativeToolTip": "MVVM.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-19T22:10:19.226Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
